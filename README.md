@@ -2,7 +2,7 @@
 
 ![42_philosophers](https://github.com/user-attachments/assets/01f2a442-d021-4255-a586-db52b6af449f)
 
-## Presentation
+## Overview
 Philosophers is a project by 42 School, whose goal is to implement a simulation inspired by the philosophers problem, using threads and synchronization mechanisms.
 It focuses on concurrent management of lightweight processes, the use of mutexes to avoid race conditions, and mastery of issues related to parallelism.
 
