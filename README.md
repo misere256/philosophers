@@ -1,6 +1,6 @@
 # 🍴​ Philosophers
 
-![42_philosophers](https://github.com/user-attachments/assets/01f2a442-d021-4255-a586-db52b6af449f)
+![Demo](assets/demo.gif)
 
 ## Overview
 Philosophers is a project by 42 School, whose goal is to implement a simulation inspired by the philosophers problem, using threads and synchronization mechanisms.
